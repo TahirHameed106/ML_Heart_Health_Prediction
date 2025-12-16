@@ -1,0 +1,11 @@
+# Python defaults
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Streamlit Security: CRITICAL
+.streamlit/secrets.toml
+
+# Generated/Cached files
+.streamlit/
